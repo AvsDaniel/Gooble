@@ -1,0 +1,9 @@
+.vs/
+[Bb]in/
+[Oo]bj/
+/packages/
+*.WebView2/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
